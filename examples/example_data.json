@@ -1,0 +1,18 @@
+{
+  "description": "Q235 low-carbon steel tensile test data",
+  "standard": "GB/T 228.1-2021",
+  "diameter_measurements": [[9.92, 9.95], [9.89, 9.93], [9.91, 9.88]],
+  "gauge_length": 50.0,
+  "elastic_data": [
+    [7.0, 0.0213],
+    [10.0, 0.0312],
+    [13.0, 0.0407],
+    [16.0, 0.0497],
+    [19.0, 0.0589],
+    [22.0, 0.0679]
+  ],
+  "yield_load": 27.579,
+  "max_load": 42.200,
+  "final_gauge_length": 67.03,
+  "neck_diameters": [6.03, 6.13]
+}
